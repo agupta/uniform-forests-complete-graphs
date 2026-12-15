@@ -1,3 +1,5 @@
+> **This project has moved to [agupta/math/uniform-forests-complete-graphs](https://github.com/agupta/math/tree/main/uniform-forests-complete-graphs).** Please use that directory for current files and [agupta/math](https://github.com/agupta/math/issues) for new issues. This copy preserves earlier citations and file links.
+
 # Negative correlation in uniform forests of complete graphs
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21833802.svg)](https://doi.org/10.5281/zenodo.21833802)
